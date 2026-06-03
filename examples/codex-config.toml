@@ -1,0 +1,13 @@
+# OpenAI Codex CLI: add to ~/.codex/config.toml
+# Local (stdio):
+[mcp_servers.ado]
+command = "npx"
+args = ["-y", "@azure-devops/mcp", "<your-org>"]
+
+# Optional: use a Personal Access Token instead of interactive login
+# [mcp_servers.ado.env]
+# AZURE_DEVOPS_PAT = "paste-your-token-here"
+
+# Remote (Streamable HTTP) alternative, instead of the stdio block above:
+# [mcp_servers.ado]
+# url = "https://mcp.dev.azure.com/<your-org>"
